@@ -1,19 +1,22 @@
 <!DOCTYPE html>
-<html lang="en">   
-    <body>
-        <h1>My First JavaScript</h1>
+<html lang="en">
 
-        <button type="button" onclick="document.getElementById('demo').innerHTML = Date()">Click me to Display Date and Time</button>
+<body>
+    <h1>My First JavaScript</h1>
 
-        <p id="demo"></p>
+    <button type="button" onclick="document.getElementById('demo').innerHTML = Date()">Click me to Display Date and
+        Time</button>
 
-        <input type="text" id="number1" placeholder="Enter number 1"> <br/>
-        <input type="text" id="number2" placeholder="Enter number 2"> <br/>
-        <button type="button" onclick="getAnswers()">Click to Display All Answers</button><br/>
+    <p id="demo"></p>
 
-        <p id="result"></p>
+    <input type="text" id="number1" placeholder="Enter number 1"> <br />
+    <input type="text" id="number2" placeholder="Enter number 2"> <br />
+    <button type="button" onclick="getAnswers()">Click to Display All Answers</button><br />
 
-    </body>
+    <p id="result"></p>
+
+</body>
+
 </html>
 
 <script>
@@ -29,10 +32,10 @@
             return;
         }
         var quotient = num1 / num2;
-        document.getElementById("result").innerHTML = "The Sum of the two numbers is: " + sum + 
-                                                      "<br/>The Difference of the two numbers is: " + diff + 
-                                                      "<br/>The Product of the two numbers is: " + product + 
-                                                      "<br/>The Quotient of the two numbers is: " + quotient + 
-                                                      "<br/>The Modulo of the two numbers is: " + modulo;
+        document.getElementById("result").innerHTML = "The Sum of the two numbers is: " + sum +
+            "<br/>The Difference of the two numbers is: " + diff +
+            "<br/>The Product of the two numbers is: " + product +
+            "<br/>The Quotient of the two numbers is: " + quotient +
+            "<br/>The Modulo of the two numbers is: " + modulo;
     }
 </script>

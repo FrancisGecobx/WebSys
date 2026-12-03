@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    color: #222;
+    background: #fff;
+    margin: 10px;
+}
+
+.form {
+    width: 1000px;
+    margin: auto;
+    border: 2px solid #d6338a;
+    padding: 0;
+}
+
+table {
+    border-collapse: collapse;
+    width: 100%;
+    table-layout: fixed;
+}
+
+td {
+    border: 1px solid #d6338a;
+    padding: 2px 4px;
+}
+
+.cap {
+    font-size: 10.5px;
+    color: #7a4aa8;
+    text-align: center;
+    vertical-align: bottom;
+    height: 34px;
+}
+
+.lbl {
+    font-size: 12.5px;
+    text-align: left;
+    vertical-align: middle;
+}
+
+.grp {
+    font-weight: bold;
+    text-align: center;
+    font-size: 14px;
+}
+
+.nm div {
+    border-bottom: 1px solid #ccc;
+    height: 22px;
+    font-size: 10.5px;
+    color: #7a4aa8;
+    line-height: 30px;
+}
+
+.sec {
+    border-top: 2px solid #d6338a;
+    padding: 4px 6px;
+}
+
+.f {
+    display: inline-block;
+    border-bottom: 1px dotted #000;
+}
+
+.c {
+    font-size: 10.5px;
+    color: #7a4aa8;
+    text-align: center;
+}
+
+.box {
+    display: inline-block;
+    width: 28px;
+    height: 22px;
+    border: 1px solid #d6338a;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+.nb td {
+    border: none;
+}
+
+.ln {
+    border-bottom: 1px solid #999;
+    height: 20px;
+}
+
+.cb {
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    border: 1px solid #d6338a;
+    vertical-align: middle;
+    margin-right: 6px;
+}
+
+.fu td {
+    border: 1px solid #d6338a;
+    height: 22px;
+    font-size: 11px;
+    text-align: center;
+}
